@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explora modos de Brawl Stars como Atrapagemas, Supervivencia y Balón Brawl, con un video de ejemplo.">
+  <title>Brawl Stars | Modos de juego</title>
+  <link rel="icon" href="../media/img/favicon.svg" type="image/svg+xml">
+  <!-- PA4: Bootstrap solo en esta página, antes del CSS propio. -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body id="arriba" class="pagina-bootstrap">
+  <!-- El enlace de salto mejora la navegación con teclado. -->
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <!-- La misma cabecera mantiene una navegación consistente en todo el sitio. -->
+  <header class="cabecera"><div class="contenedor cabecera-interior">
+    <a class="marca" href="../index.html"><i class="fa-solid fa-star" aria-hidden="true"></i> Brawl Guía</a>
+    <!-- Como estamos dentro de pages, ../ permite volver a la raíz. -->
+    <nav aria-label="Navegación principal"><ul class="menu">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../index.html#brawlers">Brawlers</a></li>
+      <li><a href="modos.html" aria-current="page">Modos</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul></nav>
+  </div></header>
+  <main id="contenido">
+    <!-- Esta página conserva los modos y el video del proyecto PA2. -->
+    <section class="hero hero-interno"><div class="contenedor hero-contenido"><p class="etiqueta">Aprende a jugar</p><h1>Modos de juego</h1><p>Descubre distintas estrategias y objetivos para disfrutar cada partida.</p><a class="boton" href="#lista-modos">Conocer modos</a></div></section>
+    <!-- PA4: cuadrícula responsive y tres cards de Bootstrap. -->
+    <section id="lista-modos" class="seccion contenedor" aria-labelledby="titulo-lista">
+      <h2 id="titulo-lista">Elige tu desafío</h2>
+      <p class="subtitulo">Tres formas de disfrutar Brawl Stars.</p>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100 shadow-sm modo-card">
+            <img src="../media/img/modos.jpg" class="card-img-top" alt="Imagen ilustrativa de Brawl Stars">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h4"><i class="fa-solid fa-gem" aria-hidden="true"></i> Atrapagemas</h3>
+              <p class="card-text">Dos equipos compiten por reunir y conservar gemas hasta completar la cuenta regresiva.</p>
+              <a class="btn btn-primary mt-auto" href="#gemas">Ver objetivo</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100 shadow-sm modo-card">
+            <img src="../media/img/modos.jpg" class="card-img-top" alt="Imagen ilustrativa de Brawl Stars">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h4"><i class="fa-solid fa-skull" aria-hidden="true"></i> Supervivencia</h3>
+              <p class="card-text">Compite individualmente o en dúo y procura ser el último en pie.</p>
+              <a class="btn btn-primary mt-auto" href="#supervivencia">Ver objetivo</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card h-100 shadow-sm modo-card">
+            <img src="../media/img/modos.jpg" class="card-img-top" alt="Imagen ilustrativa de Brawl Stars">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h4"><i class="fa-solid fa-futbol" aria-hidden="true"></i> Balón Brawl</h3>
+              <p class="card-text">Trabaja con tu equipo para marcar goles mientras defiendes tu portería.</p>
+              <a class="btn btn-primary mt-auto" href="#balon">Ver objetivo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <!-- PA4: tabla adaptable con filas alternadas. -->
+      <h2 class="mt-5">Compara los modos</h2>
+      <div class="table-responsive">
+        <table class="table table-striped table-hover align-middle">
+          <thead><tr><th scope="col">Modo</th><th scope="col">Equipo</th><th scope="col">Objetivo</th></tr></thead>
+          <tbody>
+            <tr id="gemas"><th scope="row">Atrapagemas</th><td>Equipos</td><td>Conservar 10 gemas</td></tr>
+            <tr id="supervivencia"><th scope="row">Supervivencia</th><td>Solo o dúo</td><td>Ser el último en pie</td></tr>
+            <tr id="balon"><th scope="row">Balón Brawl</th><td>Equipos</td><td>Marcar goles</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- PA4: variantes principal, outline y estado desactivado. -->
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        <a class="btn btn-primary" href="#video">Ver gameplay</a>
+        <a class="btn btn-outline-primary" href="contacto.html#registro">Elegir mi modo favorito</a>
+        <button class="btn btn-secondary" type="button" disabled>Más modos próximamente</button>
+      </div>
+    </section>
+    <!-- El video local incluye controles, portada y un fragmento de reproducción con #t. -->
+    <section id="video" class="seccion franja" aria-labelledby="titulo-video"><div class="contenedor video-seccion"><h2 id="titulo-video">Video de una partida</h2><p>Ejemplo de gameplay. Puedes controlar la reproducción y el volumen.</p>
+      <video controls preload="metadata" poster="../media/video/poster.jpg" aria-label="Video de una partida de Brawl Stars"><source src="../media/video/gameplay.mp4#t=2,8" type="video/mp4">Tu navegador no puede reproducir este video.</video>
+      <!-- Este video fue grabado por mí durante una partida de Brawl Stars. Lo incluí para mostrar un ejemplo real del modo Balón Brawl. -->
+     <p>Gameplay de Brawl Stars en el modo Balón Brawl.</p>
+    </div></section>
+  </main>
+  <!-- El pie repite el crédito y mantiene seguro el enlace externo. -->
+  <footer class="pie"><div class="contenedor"><p>Proyecto académico de Diseño y Desarrollo Web · Sitio no oficial.</p><address>Referencia: <a href="https://supercell.com/en/games/brawlstars/" target="_blank" rel="noopener">Sitio oficial de Brawl Stars</a></address></div></footer>
+  <!-- Este acceso fijo lleva al inicio con desplazamiento suave. -->
+  <a class="volver" href="#arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

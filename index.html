@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guía de Brawl Stars: conoce a Shelly, Colt y Spike y descubre sus habilidades.">
+  <title>Brawl Stars | Inicio</title>
+  <link rel="icon" href="media/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body id="arriba">
+  <!-- Este enlace permite saltar al contenido principal usando el teclado. -->
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <!-- La cabecera se mantiene visible para facilitar el acceso al menú. -->
+  <header class="cabecera">
+    <div class="contenedor cabecera-interior">
+      <a class="marca" href="index.html"><i class="fa-solid fa-star" aria-hidden="true"></i> Brawl Guía</a>
+      <!-- El menú conecta las tres páginas y las secciones principales del sitio. -->
+      <nav aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="#brawlers">Brawlers</a></li>
+          <li><a href="pages/modos.html">Modos</a></li>
+          <li><a href="pages/modos.html#video">Video</a></li>
+          <li><a href="pages/contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <!-- Esta sección presenta el tema y dirige al visitante hacia la otra página. -->
+    <section class="hero" aria-labelledby="titulo-inicio">
+      <div class="contenedor hero-contenido">
+        <p class="etiqueta">Guía hecha por fans</p>
+        <h1 id="titulo-inicio">¡Descubre el universo de Brawl Stars!</h1>
+        <p>Conoce a algunos brawlers populares, aprende sus características y explora diferentes modos de juego.</p>
+        <a class="boton" href="pages/modos.html">Explorar modos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+    <!-- PA4: bxSlider presenta los personajes en un carrusel accesible. -->
+    <section class="seccion contenedor" id="brawlers" aria-labelledby="titulo-brawlers">
+      <h2 id="titulo-brawlers">Brawlers destacados</h2>
+      <p class="subtitulo">Tres personajes con estilos de combate diferentes.</p>
+      <div class="slider-brawlers">
+        <article class="tarjeta">
+          <div class="foto-contenedor"><img src="media/img/shelly.jpg" alt="Ilustración de Shelly, personaje de Brawl Stars"><span class="insignia">Inicial</span></div>
+          <div class="tarjeta-contenido"><h3>Shelly</h3><p>Una luchadora versátil que utiliza una escopeta y destaca a corta distancia.</p></div>
+        </article>
+        <article class="tarjeta">
+          <div class="foto-contenedor"><img src="media/img/colt.jpg" alt="Ilustración de Colt, personaje de Brawl Stars"><span class="insignia">Precisión</span></div>
+          <div class="tarjeta-contenido"><h3>Colt</h3><p>Ataca con una ráfaga de proyectiles y premia la buena puntería.</p></div>
+        </article>
+        <article class="tarjeta">
+          <div class="foto-contenedor"><img src="media/img/spike.jpg" alt="Ilustración de Spike, personaje de Brawl Stars"><span class="insignia">Control</span></div>
+          <div class="tarjeta-contenido"><h3>Spike</h3><p>Utiliza ataques con espinas para controlar zonas del campo de batalla.</p></div>
+        </article>
+      </div>
+    </section>
+    <!-- Esta sección usa una imagen y texto para presentar los modos. -->
+    <section class="seccion franja" aria-labelledby="titulo-modos">
+      <div class="contenedor dos-columnas">
+        <figure class="imagen-destacada"><img src="media/img/modos.jpg" alt="Escena ilustrativa de una partida de Brawl Stars" loading="lazy"><figcaption>Elige el modo que mejor se adapte a tu equipo.</figcaption></figure>
+        <div><h2 id="titulo-modos">Cada partida es diferente</h2><p>Desde combates individuales hasta objetivos en equipo, Brawl Stars ofrece varias formas de jugar.</p><a class="boton boton-secundario" href="pages/modos.html#lista-modos">Ver los modos</a></div>
+      </div>
+    </section>
+  </main>
+  <!-- El pie incluye un enlace externo seguro y un ancla de contacto. -->
+  <footer id="contacto" class="pie"><div class="contenedor"><p>Proyecto académico de Diseño y Desarrollo Web · Sitio no oficial.</p><address>Referencia: <a href="https://supercell.com/en/games/brawlstars/" target="_blank" rel="noopener">Sitio oficial de Brawl Stars</a></address></div></footer>
+  <!-- El botón fijo facilita volver al inicio de la página. -->
+  <a class="volver" href="#arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+  <!-- PA4: primero jQuery, luego el plugin y finalmente nuestro JS. -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>

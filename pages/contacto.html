@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Únete a la comunidad de Brawl Guía y conoce nuestros modos favoritos.">
+  <title>Brawl Stars | Contacto y comunidad</title>
+  <link rel="icon" href="../media/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body id="arriba">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera"><div class="contenedor cabecera-interior">
+<a class="marca" href="../index.html"><i class="fa-solid fa-star" aria-hidden="true"></i> Brawl Guía</a>
+<nav aria-label="Navegación principal"><ul class="menu">
+<li><a href="../index.html">Inicio</a></li>
+<li><a href="../index.html#brawlers">Brawlers</a></li>
+<li><a href="modos.html">Modos</a></li>
+<li><a href="modos.html#video">Video</a></li>
+<li><a href="contacto.html" aria-current="page">Contacto</a></li>
+</ul></nav></div></header>
+<main id="contenido">
+<section class="hero hero-interno"><div class="contenedor hero-contenido"><p class="etiqueta">Comunidad de fans</p><h1>¡Forma parte de Brawl Guía!</h1><p>Cuéntanos qué te gusta de Brawl Stars y descubre más sobre los modos de juego.</p><a class="boton" href="#registro">Ir al formulario</a></div></section>
+<section class="seccion contenedor comunidad-grid" aria-label="Formulario e información">
+<div class="panel" id="registro"><h2>Registro de fans</h2><p>Completa tus datos para participar en nuestra comunidad. Este es un formulario de demostración académica; no almacena información.</p>
+<form action="contacto.html" method="get" class="formulario" onsubmit="event.preventDefault(); document.getElementById('aviso').hidden = false;" onreset="document.getElementById('aviso').hidden = true;">
+<fieldset><legend>Tus datos</legend>
+<div class="campos-grid">
+<div class="campo"><label for="nombre">Nombre de jugador *</label><input id="nombre" name="nombre" type="text" required minlength="3" maxlength="25" placeholder="Ej. Brawler123" autocomplete="nickname"></div>
+<div class="campo"><label for="correo">Correo electrónico *</label><input id="correo" name="correo" type="email" required placeholder="correo@ejemplo.com" autocomplete="email"></div>
+<div class="campo"><label for="edad">Edad *</label><input id="edad" name="edad" type="number" required min="13" max="99" placeholder="13 a 99"></div>
+<div class="campo"><label for="fecha">Fecha en que empezaste a jugar *</label><input id="fecha" name="fecha" type="date" required></div>
+<div class="campo"><label for="modo">Modo favorito *</label><select id="modo" name="modo" required><option value="">Selecciona un modo</option><option>Atrapagemas</option><option>Supervivencia</option><option>Balón Brawl</option></select></div>
+<div class="campo"><label for="codigo">Código de fan (4 números) *</label><input id="codigo" name="codigo" type="text" inputmode="numeric" pattern="[0-9]{4}" title="Ingresa exactamente cuatro números" required placeholder="Ej. 1234"></div>
+</div></fieldset>
+<fieldset><legend>Tu opinión</legend>
+<p class="pregunta">¿Cómo prefieres jugar?</p><div class="opciones"><label><input type="radio" name="equipo" value="solo" required> Solo</label><label><input type="radio" name="equipo" value="equipo"> En equipo</label></div>
+<div class="campo"><label for="mensaje">¿Qué mejorarías de nuestra guía?</label><textarea id="mensaje" name="mensaje" rows="4" maxlength="300" placeholder="Escribe tu sugerencia..."></textarea></div>
+<label class="aceptar"><input type="checkbox" name="acepto" required> Confirmo que este formulario es una demostración académica. *</label>
+</fieldset>
+<div class="acciones"><button class="boton" type="submit">Enviar registro</button><button class="boton boton-secundario" type="reset">Limpiar</button></div>
+<p id="aviso" class="aviso" role="status" hidden>¡Formulario validado! Esta demostración no envía ni guarda tus datos.</p>
+</form></div>
+<aside class="panel panel-info"><img class="comunidad-icono" src="../media/img/favicon.svg" alt="Estrella del logo de Brawl Guía"><h2>Sobre nuestra comunidad</h2><p>Este espacio está pensado para compartir consejos, modos favoritos y experiencias entre jugadores.</p><p>Recuerda que Brawl Guía es un proyecto académico y no es una página oficial de Supercell.</p></aside>
+</section>
+<section class="seccion franja" id="comparativa"><div class="contenedor"><h2>Comparación de modos</h2><p class="subtitulo">Una guía rápida para elegir cómo jugar.</p><div class="tabla-scroll"><table><caption>Modos destacados de Brawl Stars</caption><thead><tr><th scope="col">Modo</th><th scope="col">Estilo</th><th scope="col">Objetivo</th><th scope="col">Consejo</th></tr></thead><tbody><tr><th scope="row">Atrapagemas</th><td>Por equipos</td><td>Conservar 10 gemas</td><td>Protege al compañero que lleva las gemas</td></tr><tr><th scope="row">Supervivencia</th><td>Solo o dúo</td><td>Ser el último en pie</td><td>Aprovecha la cobertura</td></tr><tr><th scope="row">Balón Brawl</th><td>Por equipos</td><td>Marcar goles</td><td>Coordina los pases</td></tr></tbody><tfoot><tr><th scope="row" colspan="4">Consejo general: elige el modo según tu estilo de juego y tu equipo.</th></tr></tfoot></table></div></div></section>
+<section class="seccion contenedor" id="mapa"><h2>Ubicación de referencia</h2><p>Como esta guía es virtual, mostramos un mapa de Lima, Perú, solo como referencia geográfica; no contamos con una sede física.</p><div class="mapa-responsive"><iframe title="Mapa de referencia de Lima, Perú" src="https://www.google.com/maps?q=Lima%2C%20Peru&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></section>
+<section class="seccion contenedor referencias" aria-labelledby="titulo-referencias">
+<h2 id="titulo-referencias">Referencias</h2>
+<p>Supercell. (s. f.). <em>Brawl Stars</em>. <a href="https://supercell.com/en/games/brawlstars/" target="_blank" rel="noopener noreferrer">https://supercell.com/en/games/brawlstars/</a></p>
+<p>Google. (s. f.). <em>Google Maps: Lima, Perú</em>. <a href="https://www.google.com/maps?q=Lima%2C%20Peru" target="_blank" rel="noopener noreferrer">https://www.google.com/maps</a></p>
+<p>jQuery Team. (s. f.). <em>jQuery</em>. <a href="https://jquery.com/">https://jquery.com/</a></p>
+<p>bxSlider. (s. f.). <em>bxSlider: Responsive jQuery content slider</em>. <a href="https://bxslider.com/">https://bxslider.com/</a></p>
+<p>Bootstrap Team. (s. f.). <em>Bootstrap 5.3</em>. <a href="https://getbootstrap.com/docs/5.3/">https://getbootstrap.com/docs/5.3/</a></p>
+<p>Font Awesome. (s. f.). <em>Font Awesome</em>. <a href="https://fontawesome.com/">https://fontawesome.com/</a></p>
+<p>Google. (s. f.). <em>Nunito</em>. Google Fonts. <a href="https://fonts.google.com/specimen/Nunito">https://fonts.google.com/specimen/Nunito</a></p>
+<!-- Las imágenes y el video se conservan de la PA3. Completar créditos de imágenes si se conoce su origen. -->
+</section>
+</main>
+<footer class="pie"><div class="contenedor"><p>Proyecto académico de Diseño y Desarrollo Web · Sitio no oficial.</p><address>Referencia: <a href="https://supercell.com/en/games/brawlstars/" target="_blank" rel="noopener">Sitio oficial de Brawl Stars</a></address></div></footer>
+<a class="volver" href="#arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+</body></html>
