@@ -15,17 +15,42 @@
   <!-- El enlace de salto mejora la navegación con teclado. -->
   <a class="saltar" href="#contenido">Saltar al contenido</a>
   <!-- La misma cabecera mantiene una navegación consistente en todo el sitio. -->
-  <header class="cabecera"><div class="contenedor cabecera-interior">
-    <a class="marca" href="../index.html"><i class="fa-solid fa-star" aria-hidden="true"></i> Brawl Guía</a>
-    <!-- Como estamos dentro de pages, ../ permite volver a la raíz. -->
-    <nav aria-label="Navegación principal"><ul class="menu">
-      <li><a href="../index.html">Inicio</a></li>
-      <li><a href="../index.html#brawlers">Brawlers</a></li>
-      <li><a href="modos.html" aria-current="page">Modos</a></li>
-      <li><a href="#video">Video</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-    </ul></nav>
-  </div></header>
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">
+        <i class="fa-solid fa-star text-warning"></i> Brawl Guía
+      </a>
+
+      <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal" aria-expanded="false"
+        aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="brawlers.html">Brawlers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="modos.html">Modos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#video">Video</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contacto.html">Contacto</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
   <main id="contenido">
     <!-- Esta página conserva los modos y el video del proyecto PA2. -->
     <section class="hero hero-interno"><div class="contenedor hero-contenido"><p class="etiqueta">Aprende a jugar</p><h1>Modos de juego</h1><p>Descubre distintas estrategias y objetivos para disfrutar cada partida.</p><a class="boton" href="#lista-modos">Conocer modos</a></div></section>
@@ -33,7 +58,7 @@
     <section id="lista-modos" class="seccion contenedor" aria-labelledby="titulo-lista">
       <h2 id="titulo-lista">Elige tu desafío</h2>
       <p class="subtitulo">Tres formas de disfrutar Brawl Stars.</p>
-      <div class="row g-3 g-lg-4 justify-content-center"></div>
+      <div class="row g-3 g-lg-4 justify-content-center">
         <div class="col-12 col-md-6 col-lg-4">
           <article class="card h-100 shadow-sm modo-card">
             <img src="../media/img/modos.jpg" class="card-img-top" alt="Imagen ilustrativa de Brawl Stars">
@@ -92,7 +117,31 @@
     </div></section>
   </main>
   <!-- El pie repite el crédito y mantiene seguro el enlace externo. -->
-  <footer class="pie"><div class="contenedor"><p>Proyecto académico de Diseño y Desarrollo Web · Sitio no oficial.</p><address>Referencia: <a href="https://supercell.com/en/games/brawlstars/" target="_blank" rel="noopener">Sitio oficial de Brawl Stars</a></address></div></footer>
+ <footer id="contacto" class="pie bg-dark text-white">
+  <div class="container text-center py-4">
+    <h5 class="fw-bold">
+      <i class="fa-solid fa-star text-warning"></i> Brawl Guía
+    </h5>
+
+    <p>Proyecto académico de Diseño y Desarrollo Web.</p>
+    <p>Sitio no oficial de Brawl Stars.</p>
+
+    <p>
+      Referencia:
+      <a href="https://supercell.com/en/games/brawlstars/"
+        class="text-warning"
+        target="_blank" rel="noopener noreferrer">
+        Brawl Stars - Supercell
+      </a>
+    </p>
+
+    <hr>
+
+    <p class="mb-0">
+      Desarrollado por Jhostin Franz Lopez Cruz - 2026
+    </p>
+  </div>
+</footer>
   <!-- Este acceso fijo lleva al inicio con desplazamiento suave. -->
   <a class="volver" href="#arriba" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

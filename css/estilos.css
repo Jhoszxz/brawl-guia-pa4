@@ -140,3 +140,23 @@ a[href^="https://"]:not(.boton):not(.marca) { text-underline-offset:3px; }
 .pagina-bootstrap .hero h1 { font-weight: 700; }
 .pagina-bootstrap .hero p { margin-block: 1em; }
 .pagina-bootstrap .seccion h2 { font-weight: 700; line-height: 1.6; }
+/* Evaluación final: cuadrícula responsive del formulario */
+.registro-campos > div {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .registro-campos > div {
+    width: 50%;
+  }
+}
+
+.registro-campos .form-control,
+.registro-campos .form-select {
+  width: 100%;
+  min-height: 42px;
+}
+
+.registro-campos .form-label {
+  font-weight: 700;
+}
