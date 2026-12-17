@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<link rel="stylesheet" href="https://cdn.datatables.net/2.1.8/css/dataTables.bootstrap5.min.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brawl Stars | Brawlers</title>
+
+  <link rel="icon" href="../media/img/favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+</head>
+
+<body>
+
+  <!-- Menú responsive de Bootstrap -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="../index.html">
+          <i class="fa-solid fa-star text-warning"></i> Brawl Guía
+        </a>
+
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal" aria-expanded="false"
+          aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="../index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="brawlers.html">Brawlers</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="modos.html">Modos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="modos.html#video">Video</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-5">
+
+    <section class="text-center mb-5">
+      <h1 class="fw-bold">Conoce a los Brawlers</h1>
+      <p class="text-secondary">
+        Descubre sus habilidades y elige tu personaje favorito.
+      </p>
+    </section>
+
+    <!-- Tarjetas y cuadrícula responsive -->
+    <section class="row g-4 mb-5">
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <a href="../media/img/shelly.jpg" data-lightbox="brawlers" data-title="Shelly">
+  <img src="../media/img/shelly.jpg"
+    class="card-img-top p-3"
+    style="height: 250px; object-fit: contain;"
+    alt="Shelly">
+</a>
+
+          <div class="card-body">
+            <h2 class="card-title h4">Shelly</h2>
+            <span class="badge bg-warning text-dark">Inicial</span>
+            <p class="card-text mt-3">
+              Una luchadora que utiliza una escopeta y destaca
+              en los combates a corta distancia.
+            </p>
+            <button class="btn btn-primary"
+              data-bs-toggle="modal" data-bs-target="#modalShelly">
+              Ver habilidades
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <a href="../media/img/colt.jpg" data-lightbox="brawlers" data-title="Colt">
+  <img src="../media/img/colt.jpg"
+    class="card-img-top p-3"
+    style="height: 250px; object-fit: contain;"
+    alt="Colt">
+</a>
+
+          <div class="card-body">
+            <h2 class="card-title h4">Colt</h2>
+            <span class="badge bg-primary">Precisión</span>
+            <p class="card-text mt-3">
+              Un personaje que dispara ráfagas de proyectiles
+              y necesita buena puntería.
+            </p>
+            <button class="btn btn-primary"
+              data-bs-toggle="modal" data-bs-target="#modalColt">
+              Ver habilidades
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <a href="../media/img/spike.jpg" data-lightbox="brawlers" data-title="Spike">
+  <img src="../media/img/spike.jpg"
+    class="card-img-top p-3"
+    style="height: 250px; object-fit: contain;"
+    alt="Spike">
+</a>
+
+          <div class="card-body">
+            <h2 class="card-title h4">Spike</h2>
+            <span class="badge bg-success">Control</span>
+            <p class="card-text mt-3">
+              Un personaje que lanza espinas y permite
+              controlar diferentes zonas del mapa.
+            </p>
+            <button class="btn btn-primary"
+              data-bs-toggle="modal" data-bs-target="#modalSpike">
+              Ver habilidades
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Tabla responsive -->
+    <section class="mb-5">
+      <h2 class="fw-bold mb-3">Comparación de Brawlers</h2>
+
+      <div class="table-responsive">
+        <table id="tablaBrawlers" class="table table-striped table-bordered text-center">
+          <thead class="table-dark">
+            <tr>
+              <th>Personaje</th>
+              <th>Alcance</th>
+              <th>Estilo de juego</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Shelly</td>
+              <td>Medio</td>
+              <td>Combate cercano</td>
+            </tr>
+            <tr>
+              <td>Colt</td>
+              <td>Largo</td>
+              <td>Precisión</td>
+            </tr>
+            <tr>
+              <td>Spike</td>
+              <td>Largo</td>
+              <td>Control de zona</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Acordeón de Bootstrap -->
+    <section class="mb-5">
+      <h2 class="fw-bold mb-3">Preguntas frecuentes</h2>
+
+      <div class="accordion" id="preguntas">
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button"
+              data-bs-toggle="collapse" data-bs-target="#respuesta1">
+              ¿Qué es un Brawler?
+            </button>
+          </h3>
+
+          <div id="respuesta1" class="accordion-collapse collapse show"
+            data-bs-parent="#preguntas">
+            <div class="accordion-body">
+              Es un personaje jugable de Brawl Stars que cuenta
+              con ataques y habilidades propias.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+              data-bs-toggle="collapse" data-bs-target="#respuesta2">
+              ¿Qué personaje es recomendable para comenzar?
+            </button>
+          </h3>
+
+          <div id="respuesta2" class="accordion-collapse collapse"
+            data-bs-parent="#preguntas">
+            <div class="accordion-body">
+              Shelly es una buena opción para aprender
+              las mecánicas básicas del juego.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+              data-bs-toggle="collapse" data-bs-target="#respuesta3">
+              ¿Cómo puedo mejorar mi forma de jugar?
+            </button>
+          </h3>
+
+          <div id="respuesta3" class="accordion-collapse collapse"
+            data-bs-parent="#preguntas">
+            <div class="accordion-body">
+              Practicando con diferentes personajes, aprendiendo
+              sus habilidades y trabajando en equipo.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal de Shelly -->
+  <div class="modal fade" id="modalShelly" tabindex="-1"
+    aria-labelledby="tituloShelly" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="tituloShelly">Habilidades de Shelly</h2>
+          <button type="button" class="btn-close"
+            data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Ataque:</strong> Dispara varios perdigones con su escopeta.</p>
+          <p><strong>Súper:</strong> Realiza un disparo potente que puede destruir obstáculos.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Colt -->
+  <div class="modal fade" id="modalColt" tabindex="-1"
+    aria-labelledby="tituloColt" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="tituloColt">Habilidades de Colt</h2>
+          <button type="button" class="btn-close"
+            data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Ataque:</strong> Dispara una ráfaga de balas.</p>
+          <p><strong>Súper:</strong> Lanza una ráfaga de mayor alcance que destruye obstáculos.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Spike -->
+  <div class="modal fade" id="modalSpike" tabindex="-1"
+    aria-labelledby="tituloSpike" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="tituloSpike">Habilidades de Spike</h2>
+          <button type="button" class="btn-close"
+            data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Ataque:</strong> Lanza un proyectil que explota en espinas.</p>
+          <p><strong>Súper:</strong> Crea una zona que ralentiza y daña a los enemigos.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+<footer id="contacto" class="pie bg-dark text-white">
+  <div class="container text-center py-4">
+    <h5 class="fw-bold">
+      <i class="fa-solid fa-star text-warning"></i> Brawl Guía
+    </h5>
+
+    <p>Proyecto académico de Diseño y Desarrollo Web.</p>
+    <p>Sitio no oficial de Brawl Stars.</p>
+
+    <p>
+      Referencia:
+      <a href="https://supercell.com/en/games/brawlstars/"
+        class="text-warning"
+        target="_blank" rel="noopener noreferrer">
+        Brawl Stars - Supercell
+      </a>
+    </p>
+
+    <hr>
+
+    <p class="mb-0">
+      Desarrollado por Jhostin Franz Lopez Cruz - 2026
+    </p>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script> 
+<script src="https://cdn.datatables.net/2.1.8/js/dataTables.min.js"></script>
+<script src="https://cdn.datatables.net/2.1.8/js/dataTables.bootstrap5.min.js"></script> 
+<script>
+  $(document).ready(function () {
+    $('#tablaBrawlers').DataTable({
+      paging: false,
+      language: {
+        search: "Buscar:",
+        info: "Mostrando _TOTAL_ personajes",
+        infoEmpty: "No hay personajes",
+        infoFiltered: "(de _MAX_ personajes)",
+        zeroRecords: "No se encontraron resultados"
+      }
+    });
+  });
+</script>
+</body>
+</html>
